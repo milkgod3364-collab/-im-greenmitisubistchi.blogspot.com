@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "mcp-inspector": {
+      "commit": "811dd60566221334a2f2cc3afa9b0c31eb42496d",
+      "computedHash": "26b0eeaa479e8814ef53ade8e1300ed109ace4535cf1ab54c2f7de4ea4407805",
+      "skillPath": "skills/mcp-inspector/SKILL.md",
+      "source": "MCPJam/inspector",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
